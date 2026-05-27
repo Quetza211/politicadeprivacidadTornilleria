@@ -1,0 +1,36 @@
+Política de Privacidad
+Última actualización: 27 de mayo de 2026 
+Esta Política de Privacidad rige el uso de la aplicación móvil Tornillería Mexicana para dispositivos Android, desarrollada por Azael Martínez. La aplicación funciona como un catálogo digital de tornillería enfocado en el mercado mexicano, permitiendo la consulta técnica de dimensiones, la gestión avanzada de búsquedas y la generación de reportes en formato PDF. 
+1. Recopilación de Información Personal
+La aplicación Tornillería Mexicana está diseñada bajo un estricto principio de privacidad. No recopilamos, solicitamos, ni transmitimos ningún tipo de información de identificación personal de forma automatizada (como correos electrónicos, cuentas de usuario, números de teléfono o ubicaciones precisas por GPS). 
+Cualquier dato que introduzca el usuario de forma manual (como el nombre opcional para personalizar el reporte PDF) se procesa únicamente en el momento de la acción, no se comparte con terceros y permanece bajo el control absoluto del usuario.
+2. Almacenamiento de Información (Base de Datos Local SQLite)
+La aplicación utiliza una base de datos interna gestionada a través de SQLite para el almacenamiento de datos, operando bajo las siguientes condiciones: 
+•	Catálogo Fijo: La base de datos contiene un catálogo precargado con las especificaciones técnicas y dimensiones de los tornillos. El usuario no puede añadir piezas nuevas ni modificar los tornillos existentes en este catálogo base. Cualquier actualización del listado general es realizada exclusivamente por el desarrollador a través de las actualizaciones de la aplicación en la tienda oficial.
+•	Historial y Listas Guardadas: Para mejorar la experiencia de usuario, la aplicación permite guardar las listas de tornillos seleccionadas por el usuario directamente en la base de datos local SQLite. Esto se hace con el único propósito de que el usuario pueda volver a cargar, consultar o reutilizar sus mismas listas y selecciones en el futuro sin necesidad de buscarlas de nuevo.
+•	Privacidad Absoluta de los Datos: Toda la información de las listas guardadas y las interacciones con el catálogo se procesa de forma local y exclusiva en el almacenamiento interno asignado a la aplicación dentro del dispositivo. Ni el desarrollador ni terceras partes tienen acceso a estos registros. La aplicación funciona de manera offline para estas tareas y no se sincroniza con servidores externos ni almacenamiento en la nube. 
+
+3. Sistema de Búsqueda Interna y Navegación
+La aplicación incluye un motor de búsqueda diseñado exclusivamente para consultar los tornillos existentes dentro del catálogo local:
+•	Funcionamiento Local: El buscador trabaja al 100% de manera offline (sin necesidad de conexión a internet). 
+•	Redirección Directa: Al introducir un término y seleccionar un resultado de la búsqueda, la aplicación redirige al usuario de manera directa a la línea técnica correspondiente dentro del catálogo donde se detallan las propiedades de ese tornillo específico.
+•	Sin Rastreo: Los términos de búsqueda ingresados por el usuario se procesan al instante en la memoria del dispositivo; no se registran, no se recopilan ni se envían a ningún servidor externo para análisis de comportamiento. 
+4. Generación de Archivos PDF y Personalización
+La aplicación cuenta con una función para exportar las listas de tornillos seleccionadas en documentos con formato .pdf. 
+•	Personalización Anónima u Opcional: Al generar el PDF, el usuario tiene la libertad de introducir un nombre para identificar el reporte o elegir mantener el documento en el anonimato. Este proceso es completamente manual y opcional. El nombre ingresado solo se plasma visualmente en el archivo PDF y no se guarda en ninguna base de datos ni registro externo.
+•	Control de Compartición: La creación de los archivos es iniciada por el usuario. Una vez generado el PDF localmente, el usuario puede guardarlo en su dispositivo o compartirlo a través de aplicaciones de mensajería o correo electrónico de terceros (como WhatsApp o Gmail), ocurriendo dicha transferencia totalmente fuera del entorno de la aplicación. 
+•	Permisos requeridos: Para que la aplicación pueda escribir y exportar con éxito los documentos PDF en el almacenamiento del teléfono, se solicitarán los permisos estándar de lectura/escritura de archivos. 
+5. Uso de Servicios de Terceros (Publicidad)
+Para garantizar el mantenimiento técnico y la gratuidad de la herramienta, la aplicación integra únicamente el servicio publicitario de Google AdMob. Google AdMob puede recopilar y procesar datos e identificadores lógicos limitados de forma automática para desplegar anuncios relevantes y auditar el rendimiento: 
+•	Ubicación aproximada basada en la red celular o Wi-Fi (a nivel de ciudad, nunca la ubicación exacta por GPS). 
+•	Información técnica del dispositivo (modelo, marca, sistema operativo e idioma). 
+•	Datos de interacción publicitaria (clics en los banners, impresiones o tiempo de visualización). 
+•	El ID de publicidad de Android del dispositivo. 
+6. Control de Cookies y Publicidad por el Usuario
+Google y sus socios comerciales emplean tecnologías de cookies e identificadores móviles para servir anuncios basados en las visitas previas del usuario a esta u otras aplicaciones. 
+Cualquier usuario puede gestionar o inhabilitar la personalización de estos anuncios desde la configuración de privacidad de su dispositivo Android (siguiendo por lo general la ruta: Ajustes > Google > Anuncios > Borrar o Restablecer ID de publicidad). 
+Para conocer más a fondo el tratamiento de datos por parte de la plataforma publicitaria, consulte la política oficial de Google AdMob en:
+https://support.google.com/admob/answer/6128543?hl=es-MX
+7. Cambios a esta Política de Privacidad
+El desarrollador se reserva el derecho de actualizar este texto legal para reflejar adiciones futuras en el catálogo de tornillos o adaptaciones a nuevas normativas comerciales o de la tienda de aplicaciones. Cualquier cambio sustancial será notificado a través de una actualización dentro de la interfaz de la aplicación, modificando la fecha de la última actualización en la parte superior. 
+
